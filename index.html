@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap"><h1>Student Record Management</h1><p>Simple student directory and record manager</p></div>
+  </header>
+  
+  <main class="wrap">
+    
+    <section class="panel">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <input id="studentName" placeholder="Student name" required>
+        <input id="studentId" placeholder="Student ID" required>
+        <input id="studentCourse" placeholder="Course (e.g. BCA)" required>
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+    
+    <section class="panel">
+      <div class="toolbar"><h2>Student Records</h2><input id="search" placeholder="Search by name, ID or course"></div>
+      <p id="count" class="muted"></p>
+      <div class="table-scroll"><table><thead><tr><th>Name</th><th>Student ID</th><th>Course</th><th>Action</th></tr></thead><tbody id="studentRows"></tbody></table></div>
+      <p id="empty" class="muted">No records yet. Add a student above.</p>
+    </section>
+  
+  </main>
+  
+  <footer>Frontend demo • HTML, CSS and JavaScript</footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
